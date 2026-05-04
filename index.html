@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container"> 
+
+        <header>
+            <h1>Mis Tareas</h1>
+        </header>
+        <div class="estadisticas">
+    <div class="stat">
+        <span id="total">0</span>
+        <small>Total</small>
+    </div>
+    <div class="stat">
+        <span id="pendientes">0</span>
+        <small>Pendientes</small>
+    </div>
+    <div class="stat">
+        <span id="completadas">0</span>
+        <small>Completadas</small>
+    </div>
+    </div>
+        <section class="formulario">
+            <input type="text" id="input-tarea" placeholder="Escribe una nueva tareas..." />
+            <button id="btn-agregar">Agregar</button>
+        </section>
+
+        <ul id="lista-tareas">
+
+        </ul>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

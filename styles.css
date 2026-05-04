@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.contenedor {
+    background-color: white;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color:#1a1a1a;
+
+}
+
+.formulario {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.formulario input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.formulario input:focus {
+    border-color: #7f77dd;
+}
+
+.formulario button {
+    padding: 10px 18px;
+    background-color: #7f77dd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.formulario button:hover {
+    background-color: #534ab7;
+}
+
+#lista-tareas {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#lista-tareas li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#lista-tareas li button {
+    background: none;
+    border: none;
+    color: #999;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+#lista-tareas li button:hover {
+    background-color: #fee2e2;
+    color:#dc2626;
+}
+
+.completada {
+    text-decoration: line-through;
+    opacity: 0.6;
+    cursor: pointer;
+}
+.estadisticas {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.stat {
+  flex: 1;
+  background-color: #f0f2f5;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.stat span {
+  display: block;
+  font-size: 22px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.stat small {
+  font-size: 11px;
+  color: #888;
+}
